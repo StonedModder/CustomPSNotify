@@ -1,3 +1,11 @@
+<!-- unleashedapi -->
+<p align="center">
+  <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=CustomPSNotify">
+    <img src="https://raw.githubusercontent.com/StonedModder/unleashedapi/main/assets/banner-slim.png" alt="UnleashedAPI — uncensored OpenAI-compatible AI API. Free to start." width="100%">
+  </a><br>
+  Drop-in OpenAI-compatible endpoint. <a href="https://unleashedapi.com/?utm_source=github&utm_medium=readme&utm_campaign=stonedmodder&utm_content=CustomPSNotify"><strong>UnleashedAPI</strong></a> — uncensored models, free to start.
+</p>
+
 # customPSNotify
 
 Send custom notifications to a jailbroken PS5 from any PC app — Python GUI, Electron, Node.js, or anything that can open a TCP socket.
